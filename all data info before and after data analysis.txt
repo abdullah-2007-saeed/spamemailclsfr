@@ -1,0 +1,33 @@
+data frame head:
+
+v1	v2	Unnamed: 2	Unnamed: 3	Unnamed: 4
+0	ham	Go until jurong point, crazy.. Available only ...	NaN	NaN	NaN
+1	ham	Ok lar... Joking wif u oni...	NaN	NaN	NaN
+2	spam	Free entry in 2 a wkly comp to win FA Cup fina...	NaN	NaN	NaN
+3	ham	U dun say so early hor... U c already then say...	NaN	NaN	NaN
+4	ham	Nah I don't think he goes to usf, he lives aro...	NaN	NaN	NaN
+
+after drop extra columns and change columns name:
+
+target	text
+0	ham	Go until jurong point, crazy.. Available only ...
+1	ham	Ok lar... Joking wif u oni...
+2	spam	Free entry in 2 a wkly comp to win FA Cup fina...
+3	ham	U dun say so early hor... U c already then say...
+4	ham	Nah I don't think he goes to usf, he lives aro...
+
+target converted into int:
+
+target	text
+2960	0	I'm doing da intro covers energy trends n pros...
+3962	0	If you ask her or she say any please message.
+1887	1	Urgent! Please call 09061743811 from landline....
+1082	0	Send to someone else :-)
+2997	0	No b4 Thursday
+4245	0	Well welp is sort of a semiobscure internet thing
+1802	0	Ok lor thanx... ÌÏ in school?
+2172	0	Yavnt tried yet and never played original either
+3246	0	* You gonna ring this weekend or wot?
+1852	1	This is the 2nd time we have tried 2 contact u...
+
+
